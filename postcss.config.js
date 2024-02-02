@@ -3,10 +3,4 @@ module.exports = {
     tailwindcss: {},
     autoprefixer: {},
   },
-}
-
-
-
-
-
-// Created Tailwind CSS config file: conf2
+};
